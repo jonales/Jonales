@@ -59,6 +59,7 @@
 <img src="https://img.shields.io/badge/PrimeFaces-24283B?style=for-the-badge&logo=primefaces&logoColor=7AA2F7" alt="PrimeFaces"/>
 <img src="https://img.shields.io/badge/PrimeFlex-24283B?style=for-the-badge&logo=prime&logoColor=7AA2F7" alt="PrimeFlex"/>
 <img src="https://img.shields.io/badge/Apache%20Maven-24283B?style=for-the-badge&logo=apachemaven&logoColor=E0AF68" alt="Apache Maven"/>
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
 
 **IDEs e ferramentas**
 <br/>
