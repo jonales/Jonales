@@ -55,6 +55,7 @@
 
 **Frameworks, bibliotecas e build**
 <br/>
+<img src="https://img.shields.io/badge/Spring%20AI-24283B?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="Spring AI"/>
 <img src="https://img.shields.io/badge/PrimeFaces-24283B?style=for-the-badge&logo=primefaces&logoColor=7AA2F7" alt="PrimeFaces"/>
 <img src="https://img.shields.io/badge/PrimeFlex-24283B?style=for-the-badge&logo=prime&logoColor=7AA2F7" alt="PrimeFlex"/>
 <img src="https://img.shields.io/badge/Apache%20Maven-24283B?style=for-the-badge&logo=apachemaven&logoColor=E0AF68" alt="Apache Maven"/>
@@ -71,24 +72,74 @@
 
 ## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/icons/rocket-takeoff.svg" width="20" height="20" alt=""/> Projetos em destaque
 
+Projetos selecionados entre ferramentas, integrações e aplicações que desenvolvo.
+
+### n8n Nodes — Oracle Database
+
+Node comunitário para integrar o n8n ao Oracle Database, com operações SQL/PLSQL e recursos avançados do banco.
+
 <div align="center">
+  <a href="https://github.com/Jonales/n8n-nodes-oracle-database">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Jonales&repo=n8n-nodes-oracle-database&theme=tokyonight&hide_border=true" width="420" alt="n8n Nodes Oracle Database"/>
+  </a>
+  <br/>
+  <a href="https://github.com/Jonales/n8n-nodes-oracle-database">Acessar repositório</a>
+</div>
 
-<a href="https://github.com/Jonales/n8n-nodes-oracle-database">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jonales&repo=n8n-nodes-oracle-database&theme=tokyonight&hide_border=true" width="400" alt="n8n Oracle Database"/>
-</a>
-<a href="https://github.com/Jonales/cobalt-2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jonales&repo=cobalt-2&theme=tokyonight&hide_border=true" width="400" alt="Cobalt-2"/>
-</a>
-<a href="https://github.com/Jonales/msgforge-apresentacao">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jonales&repo=msgforge-apresentacao&theme=tokyonight&hide_border=true" width="400" alt="Msgforge"/>
-</a>
-<a href="https://github.com/Jonales/winai-apresentacao">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jonales&repo=winai-apresentacao&theme=tokyonight&hide_border=true" width="400" alt="WINAI"/>
-</a>
-<a href="https://github.com/Jonales/assistente-documentos-apresentacao">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jonales&repo=assistente-documentos-apresentacao&theme=tokyonight&hide_border=true" width="400" alt="Assistente de Documentos"/>
-</a>
+---
 
+### Cobalt-2
+
+Engine Java para integração e comunicação com WhatsApp, base tecnológica do ecossistema Msgforge.
+
+<div align="center">
+  <a href="https://github.com/Jonales/cobalt-2">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Jonales&repo=cobalt-2&theme=tokyonight&hide_border=true" width="420" alt="Cobalt-2"/>
+  </a>
+  <br/>
+  <a href="https://github.com/Jonales/cobalt-2">Acessar repositório</a>
+</div>
+
+---
+
+### Msgforge
+
+Plataforma de comunicação e automação para WhatsApp, Telegram e integrações com canais digitais.
+
+<div align="center">
+  <a href="https://github.com/Jonales/msgforge-apresentacao">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Jonales&repo=msgforge-apresentacao&theme=tokyonight&hide_border=true" width="420" alt="Msgforge"/>
+  </a>
+  <br/>
+  <a href="https://github.com/Jonales/msgforge-apresentacao">Conhecer o projeto</a>
+</div>
+
+---
+
+### WINAI — Gestão Integrada
+
+Soluções integradas ao ERP Winthor para gestão, automação de processos e operações comerciais.
+
+<div align="center">
+  <a href="https://github.com/Jonales/winai-apresentacao">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Jonales&repo=winai-apresentacao&theme=tokyonight&hide_border=true" width="420" alt="WINAI Gestão Integrada"/>
+  </a>
+  <br/>
+  <a href="https://github.com/Jonales/winai-apresentacao">Conhecer o projeto</a>
+</div>
+
+---
+
+### Assistente de Documentos — IA e RAG
+
+Aplicação de IA local para consultar documentos, com recuperação contextual (RAG), Ollama e busca vetorial.
+
+<div align="center">
+  <a href="https://github.com/Jonales/assistente-documentos-apresentacao">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Jonales&repo=assistente-documentos-apresentacao&theme=tokyonight&hide_border=true" width="420" alt="Assistente de Documentos"/>
+  </a>
+  <br/>
+  <a href="https://github.com/Jonales/assistente-documentos-apresentacao">Conhecer o projeto</a>
 </div>
 
 ---
@@ -98,30 +149,23 @@
 <div align="center">
 
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Jonales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"
+    src="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
     height="180"
     alt="Estatísticas GitHub"
   />
+
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
     height="180"
     alt="Linguagens mais utilizadas - gráfico donut"
   />
 
-  <br/>
+  <br/><br/>
 
   <img
     src="https://streak-stats.demolab.com?user=Jonales&theme=tokyonight&hide_border=true"
     width="70%"
     alt="Sequência de contribuições"
-  />
-
-  <br/>
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Jonales&theme=tokyo-night&hide_border=true&area=true"
-    width="100%"
-    alt="Gráfico de atividade GitHub"
   />
 
 </div>
