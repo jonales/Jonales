@@ -37,7 +37,7 @@
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/icons/code-slash.svg" width="20" height="20" alt=""/> Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 <div align="center">
 
@@ -70,7 +70,7 @@
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/icons/rocket-takeoff.svg" width="20" height="20" alt=""/> Projetos em destaque
+## Projetos em destaque
 
 Projetos selecionados entre ferramentas, integrações e aplicações que desenvolvo.
 
@@ -144,21 +144,33 @@ Aplicação de IA local para consultar documentos, com recuperação contextual 
 
 ---
 
-## <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/icons/graph-up-arrow.svg" width="20" height="20" alt=""/> Estatísticas GitHub
+## Estatísticas GitHub
 
 <div align="center">
 
-  <img
-    src="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    height="180"
-    alt="Estatísticas GitHub"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=default&hide_border=true&include_all_commits=true"
+      height="180"
+      alt="Estatísticas GitHub"
+    />
+  </picture>
 
-  <img
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
-    height="180"
-    alt="Linguagens mais utilizadas - gráfico donut"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+    />
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+      width="420"
+      alt="Linguagens mais utilizadas - gráfico donut"
+    />
+  </picture>
 
   <br/><br/>
 
