@@ -145,33 +145,40 @@ Aplicação de IA local para consultar documentos, com recuperação contextual 
 
 ---
 
+
 ## Estatísticas GitHub
 
 <div align="center">
 
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    />
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=default&hide_border=true&include_all_commits=true"
-      height="180"
-      alt="Estatísticas GitHub"
-    />
-  </picture>
+  <a href="https://github.com/Jonales">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api?username=Jonales&show_icons=true&theme=default&hide_border=true&include_all_commits=true"
+        height="180"
+        align="center"
+        alt="Estatísticas GitHub"
+      />
+    </picture>
+  </a>
 
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
-    />
-    <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=450&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
-      width="450"
-      alt="Linguagens mais utilizadas - gráfico donut"
-    />
-  </picture>
+  <a href="https://github.com/Jonales">
+    <picture>
+      <source
+        media="(prefers-color-scheme: dark)"
+        srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+      />
+      <img
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+        height="180"
+        align="center"
+        alt="Linguagens mais utilizadas - gráfico donut"
+      />
+    </picture>
+  </a>
 
   <br/><br/>
 
@@ -182,6 +189,7 @@ Aplicação de IA local para consultar documentos, com recuperação contextual 
   />
 
 </div>
+
 
 ---
 
