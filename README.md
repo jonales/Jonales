@@ -167,8 +167,8 @@ Aplicação de IA local para consultar documentos, com recuperação contextual 
       srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
     />
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
-      width="420"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=450&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+      width="450"
       alt="Linguagens mais utilizadas - gráfico donut"
     />
   </picture>
