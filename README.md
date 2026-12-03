@@ -43,7 +43,6 @@ Desenvolvedor apaixonado por tecnologia e inovação.
 
 <div align="center">
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Jonales&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/Jonales)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/Jonales)
 
 </div>
-
