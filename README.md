@@ -6,7 +6,7 @@
 
 Analista de sistemas em Águas Lindas de Goiás (GO). Faço sistemas em Java, sites e integrações para empresas do DF e de Goiás.
 
-[Ver site](https://jonatas.tec.br) · [LinkedIn](https://www.linkedin.com/in/jonatasmeireles/) · [Fale conosco](mailto:contato@jonatas.tec.br)
+[Ver site](https://jonatas.tec.br) · [LinkedIn](https://www.linkedin.com/in/jonatasmeireles/) · [Twitter](https://twitter.com/Jonatas_mei) · [Fale conosco](mailto:contato@jonatas.tec.br)
 
 </div>
 
