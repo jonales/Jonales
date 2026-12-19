@@ -245,10 +245,10 @@ Também fiz e mantenho os sites da [4C3RT0](https://4c3rt0.com.br), a minha empr
     <picture>
       <source
         media="(prefers-color-scheme: dark)"
-        srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+        srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=tokyonight&card_width=380&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
       />
       <img
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=420&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
+        src="https://github-stats-extended.vercel.app/api/top-langs/?username=Jonales&layout=donut&theme=default&card_width=380&langs_count=8&hide_border=true&size_weight=0.5&count_weight=0.5"
         height="180"
         align="center"
         alt="Linguagens mais utilizadas - gráfico donut"
